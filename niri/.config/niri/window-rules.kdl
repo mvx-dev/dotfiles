@@ -26,6 +26,8 @@ window-rule {
 
 window-rule {
     match app-id="com.saivert.pwvucontrol"
+    // match app-id="foot" title=r#"^Network Management \(floating\)$"#
+    match app-id="foot" title=r#"Management \(floating\)$"#
     open-floating true
 }
 
