@@ -6,7 +6,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     Mod+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+Space hotkey-overlay-title="Run an Application: rofi" { spawn-sh "rofi -show drun"; }
+    Mod+Space hotkey-overlay-title="Run an Application: rofi" { spawn-sh "~/.config/rofi/launcher.sh"; }
     Mod+B hotkey-overlay-title="Open a Browswer: zen-browser" {spawn "zen-browser";}
     Mod+Alt+Space hotkey-overlay-title="Open a File Manager: yazi" {spawn-sh "kitty yazi";}
     Super+Alt+L hotkey-overlay-title="Lock the Screen: hyprlock" { spawn "hyprlock"; }

@@ -1,0 +1,18 @@
+/**
+ *
+ * Author : Aditya Shakya (adi1090x)
+ * Github : @adi1090x
+ * 
+ * Colors
+ **/
+
+@import "mocha.rasi"
+
+* {
+    background:     @base;
+    background-alt: @surface0;
+    foreground:     @text;
+    selected:       @mauve;
+    active:         @green;
+    urgent:         @rosewater;
+}
